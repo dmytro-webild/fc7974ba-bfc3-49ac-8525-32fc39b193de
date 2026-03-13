@@ -59,7 +59,7 @@ export default function LandingPage() {
             { text: "Garanta Sua Vaga Agora", href: "https://pay.kiwify.com.br/uK4dyOj?afid=oy8U0nGi" },
             { text: "Saiba Mais", href: "#about" }
           ]}
-          imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=ij2xi4"
+          imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3As64KAeySeJe9koWUQpVXoWwyP/uploaded-1773369803551-3eddc9eh.jpg"
           imageAlt="Curso Método NH Online"
           mediaAnimation="slide-up"
           imagePosition="right"
@@ -77,7 +77,7 @@ export default function LandingPage() {
             { title: "Para Iniciantes", description: "Feito para quem não tem experiência em marketing digital. Ensina tudo passo a passo desde o básico.", icon: Lightbulb },
             { title: "Foco em Resultados", description: "O objetivo principal é gerar renda pela internet através de vendas digitais e estratégias eficazes.", icon: Target }
           ]}
-          imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=5fnp31"
+          imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3As64KAeySeJe9koWUQpVXoWwyP/uploaded-1773369803551-3eddc9eh.jpg"
           imageAlt="Método NH estruturado"
           mediaAnimation="slide-up"
           imagePosition="right"
@@ -96,10 +96,10 @@ export default function LandingPage() {
           tag="Benefícios"
           tagIcon={Star}
           features={[
-            { id: "1", title: "Funciona pelo Celular", descriptions: ["Trabalhe usando apenas o celular e internet", "Sem necessidade de estrutura complexa", "Liberdade de trabalhar de qualquer lugar"], imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=9adgw5", imageAlt: "Trabalhe pelo celular" },
-            { id: "2", title: "Ganhe Dinheiro Online", descriptions: ["Gere renda pela internet através de vendas digitais", "Estratégias comprovadas de marketing", "Potencial ilimitado de ganhos"], imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=k1hfoo", imageAlt: "Ganhos online" },
-            { id: "3", title: "Não Precisa Aparecer", descriptions: ["Venda sem mostrar o rosto", "Mantenha sua privacidade", "Ideal para quem prefere trabalhar nos bastidores"], imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=la5b46", imageAlt: "Venda anônima" },
-            { id: "4", title: "Aprenda Afiliados", descriptions: ["Se afile a produtos digitais", "Venda pela Hotmart e outras plataformas", "Comissões por cada venda realizada"], imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=qrytuj", imageAlt: "Marketing de afiliados" },
+            { id: "1", title: "Funciona pelo Celular", descriptions: ["Trabalhe usando apenas o celular e internet", "Sem necessidade de estrutura complexa", "Liberdade de trabalhar de qualquer lugar"], imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3As64KAeySeJe9koWUQpVXoWwyP/uploaded-1773369803551-3eddc9eh.jpg", imageAlt: "Trabalhe pelo celular" },
+            { id: "2", title: "Ganhe Dinheiro Online", descriptions: ["Gere renda pela internet através de vendas digitais", "Estratégias comprovadas de marketing", "Potencial ilimitado de ganhos"], imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3As64KAeySeJe9koWUQpVXoWwyP/uploaded-1773369803552-4lba9yid.jpg", imageAlt: "Ganhos online" },
+            { id: "3", title: "Não Precisa Aparecer", descriptions: ["Venda sem mostrar o rosto", "Mantenha sua privacidade", "Ideal para quem prefere trabalhar nos bastidores"], imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3As64KAeySeJe9koWUQpVXoWwyP/uploaded-1773370089575-q22xgsum.png", imageAlt: "Venda anônima" },
+            { id: "4", title: "Aprenda Afiliados", descriptions: ["Se afile a produtos digitais", "Venda pela Hotmart e outras plataformas", "Comissões por cada venda realizada"], imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3As64KAeySeJe9koWUQpVXoWwyP/uploaded-1773369803552-4lba9yid.jpg", imageAlt: "Marketing de afiliados" },
             { id: "5", title: "Domina Anúncios Pagos", descriptions: ["Aprenda a fazer anúncios online profissionais", "Tráfego pago para aumentar vendas", "Estratégias de publicidade digital"], imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=ea8ss6", imageAlt: "Anúncios digitais" },
             { id: "6", title: "Mentalidade de Sucesso", descriptions: ["Desenvolva a mentalidade empreendedora", "Aprenda disciplina e foco", "Construa hábitos de sucesso"], imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=e7eng6", imageAlt: "Mentalidade empreendedora" }
           ]}
@@ -119,7 +119,7 @@ export default function LandingPage() {
           description="Números que falam por si sobre o impacto do método na vida dos alunos."
           tag="Estatísticas"
           metrics={[
-            { id: "1", value: "10+", description: "Módulos Estruturados" },
+            { id: "1", value: "50+", description: "Módulos Estruturados" },
             { id: "2", value: "100%", description: "Para Iniciantes" },
             { id: "3", value: "24/7", description: "Acesso Ilimitado" },
             { id: "4", value: "∞", description: "Renda Potencial" }
@@ -177,7 +177,7 @@ export default function LandingPage() {
           ]}
           textarea={{ name: "message", placeholder: "Me conte um pouco sobre você e seus objetivos", rows: 5, required: false }}
           useInvertedBackground={false}
-          imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=lpvq8u"
+          imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3As64KAeySeJe9koWUQpVXoWwyP/uploaded-1773369803552-4lba9yid.jpg"
           imageAlt="Contato"
           mediaAnimation="slide-up"
           mediaPosition="right"
