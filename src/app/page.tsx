@@ -100,8 +100,8 @@ export default function LandingPage() {
             { id: "2", title: "Ganhe Dinheiro Online", descriptions: ["Gere renda pela internet através de vendas digitais", "Estratégias comprovadas de marketing", "Potencial ilimitado de ganhos"], imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3As64KAeySeJe9koWUQpVXoWwyP/uploaded-1773369803552-4lba9yid.jpg", imageAlt: "Ganhos online" },
             { id: "3", title: "Não Precisa Aparecer", descriptions: ["Venda sem mostrar o rosto", "Mantenha sua privacidade", "Ideal para quem prefere trabalhar nos bastidores"], imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3As64KAeySeJe9koWUQpVXoWwyP/uploaded-1773370089575-q22xgsum.png", imageAlt: "Venda anônima" },
             { id: "4", title: "Aprenda Afiliados", descriptions: ["Se afile a produtos digitais", "Venda pela Hotmart e outras plataformas", "Comissões por cada venda realizada"], imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3As64KAeySeJe9koWUQpVXoWwyP/uploaded-1773369803552-4lba9yid.jpg", imageAlt: "Marketing de afiliados" },
-            { id: "5", title: "Domina Anúncios Pagos", descriptions: ["Aprenda a fazer anúncios online profissionais", "Tráfego pago para aumentar vendas", "Estratégias de publicidade digital"], imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=ea8ss6", imageAlt: "Anúncios digitais" },
-            { id: "6", title: "Mentalidade de Sucesso", descriptions: ["Desenvolva a mentalidade empreendedora", "Aprenda disciplina e foco", "Construa hábitos de sucesso"], imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=e7eng6", imageAlt: "Mentalidade empreendedora" }
+            { id: "5", title: "Domina Anúncios Pagos", descriptions: ["Aprenda a fazer anúncios online profissionais", "Tráfego pago para aumentar vendas", "Estratégias de publicidade digital"], imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3As64KAeySeJe9koWUQpVXoWwyP/uploaded-1773369803551-2jaqe3ol.png", imageAlt: "Anúncios digitais" },
+            { id: "6", title: "Mentalidade de Sucesso", descriptions: ["Desenvolva a mentalidade empreendedora", "Aprenda disciplina e foco", "Construa hábitos de sucesso"], imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3As64KAeySeJe9koWUQpVXoWwyP/uploaded-1773369803551-3eddc9eh.jpg", imageAlt: "Mentalidade empreendedora" }
           ]}
           gridVariant="bento-grid"
           animationType="slide-up"
@@ -134,10 +134,10 @@ export default function LandingPage() {
       <div id="testimonials" data-section="testimonials">
         <TestimonialCardTwelve
           testimonials={[
-            { id: "1", name: "Maria Silva", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=0e6gfx", imageAlt: "retrato profissional homem empresário" },
-            { id: "2", name: "João Santos", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=vaw231", imageAlt: "retrato mulher profissional empresária" },
-            { id: "3", name: "Ana Costa", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=0t8jwn", imageAlt: "retrato homem jovem empreendedor" },
-            { id: "4", name: "Pedro Oliveira", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=4x5e51", imageAlt: "mulher jovem profissional retrato" }
+            { id: "1", name: "Maria Silva", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3As64KAeySeJe9koWUQpVXoWwyP/uploaded-1773370639900-2dmstzn8.webp", imageAlt: "retrato profissional homem empresário" },
+            { id: "2", name: "João Santos", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3As64KAeySeJe9koWUQpVXoWwyP/uploaded-1773370692415-smcdn2ue.jpg", imageAlt: "retrato mulher profissional empresária" },
+            { id: "3", name: "Ana Costa", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3As64KAeySeJe9koWUQpVXoWwyP/uploaded-1773370866241-2yi4z9dh.webp", imageAlt: "retrato homem jovem empreendedor" },
+            { id: "4", name: "Pedro Oliveira", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3As64KAeySeJe9koWUQpVXoWwyP/uploaded-1773370945456-9mv5yjhz.webp", imageAlt: "mulher jovem profissional retrato" }
           ]}
           cardTitle="Milhares de Alunos Já Transformaram Suas Vidas com o Método NH"
           cardTag="Veja os Depoimentos"
@@ -177,7 +177,7 @@ export default function LandingPage() {
           ]}
           textarea={{ name: "message", placeholder: "Me conte um pouco sobre você e seus objetivos", rows: 5, required: false }}
           useInvertedBackground={false}
-          imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3As64KAeySeJe9koWUQpVXoWwyP/uploaded-1773369803552-4lba9yid.jpg"
+          imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3As64KAeySeJe9koWUQpVXoWwyP/uploaded-1773370089575-q22xgsum.png"
           imageAlt="Contato"
           mediaAnimation="slide-up"
           mediaPosition="right"
